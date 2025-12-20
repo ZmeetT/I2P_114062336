@@ -1,0 +1,251 @@
+{
+  "map": [
+    {
+      "path": "map.tmx",
+      "teleport": [
+        {
+          "x": 24,
+          "y": 23,
+          "destination": "gym.tmx"
+        }
+      ],
+      "player": {
+        "x": 16,
+        "y": 30
+      },
+      "enemy_trainers": [
+        {
+          "x": 24.0,
+          "y": 29.0,
+          "classification": "stationary",
+          "facing": "DOWN",
+          "max_tiles": 2,
+          "monster": {
+            "name": "Venusaur",
+            "hp": 160,
+            "max_hp": 160,
+            "level": 30,
+            "sprite_path": "menu_sprites/menusprite4.png",
+            "element": "Land"
+          }
+        },
+        {
+          "x": 54.0,
+          "y": 16.0,
+          "classification": "stationary",
+          "facing": "UP",
+          "max_tiles": 2,
+          "monster": {
+            "name": "Venusaur",
+            "hp": 160,
+            "max_hp": 160,
+            "level": 30,
+            "sprite_path": "menu_sprites/menusprite4.png",
+            "element": "Land"
+          }
+        },
+        {
+          "x": 31.0,
+          "y": 31.0,
+          "classification": "stationary",
+          "facing": "UP",
+          "max_tiles": 2,
+          "monster": {
+            "name": "Venusaur",
+            "hp": 160,
+            "max_hp": 160,
+            "level": 30,
+            "sprite_path": "menu_sprites/menusprite4.png",
+            "element": "Land"
+          }
+        }
+      ]
+    },
+    {
+      "path": "gym.tmx",
+      "teleport": [
+        {
+          "x": 11,
+          "y": 14,
+          "destination": "map.tmx"
+        },
+        {
+          "x": 12,
+          "y": 14,
+          "destination": "map.tmx"
+        },
+        {
+          "x": 13,
+          "y": 14,
+          "destination": "map.tmx"
+        }
+      ],
+      "player": {
+        "x": 12,
+        "y": 12
+      },
+      "last_teleport_entrance": {
+        "x": 12.0,
+        "y": 13.063999999999997
+      },
+      "enemy_trainers": []
+    }
+  ],
+  "current_map": "map.tmx",
+  "player": {
+    "x": 15.915876333808175,
+    "y": 29.124000000000013
+  },
+  "bag": {
+    "monsters": [
+      {
+        "name": "Pikachu",
+        "hp": 85,
+        "max_hp": 100,
+        "level": 25,
+        "sprite_path": "menu_sprites/menusprite1.png",
+        "element": "Grass"
+      },
+      {
+        "name": "Charizard",
+        "hp": 150,
+        "max_hp": 200,
+        "level": 36,
+        "sprite_path": "menu_sprites/menusprite2.png",
+        "element": "Grass"
+      },
+      {
+        "name": "Blastoise",
+        "hp": 120,
+        "max_hp": 180,
+        "level": 32,
+        "sprite_path": "menu_sprites/menusprite3.png",
+        "element": "Grass"
+      },
+      {
+        "name": "Venusaur",
+        "hp": 90,
+        "max_hp": 160,
+        "level": 30,
+        "sprite_path": "menu_sprites/menusprite4.png",
+        "element": "Land"
+      },
+      {
+        "name": "Gengar",
+        "hp": 110,
+        "max_hp": 140,
+        "level": 28,
+        "sprite_path": "menu_sprites/menusprite5.png",
+        "element": "Land"
+      },
+      {
+        "name": "Dragonite",
+        "hp": 180,
+        "max_hp": 220,
+        "level": 40,
+        "sprite_path": "menu_sprites/menusprite6.png",
+        "element": "Ice"
+      },
+      { "name": "Firetle", 
+        "hp": 150, 
+        "max_hp": 170, 
+        "level": 30, 
+        "sprite_path": "menu_sprites/menusprite7.png",
+        "element": "Fire"
+      },
+      { "name": "Firegon", 
+        "hp": 170, 
+        "max_hp": 200, 
+        "level": 35, 
+        "sprite_path": "menu_sprites/menusprite8.png",
+        "element": "Fire"
+      },
+      { "name": "Firebos", 
+        "hp": 200, 
+        "max_hp": 230, 
+        "level": 40, 
+        "sprite_path": "menu_sprites/menusprite9.png",
+        "element": "Fire"
+      },
+      { "name": "Starrat", 
+        "hp": 90, 
+        "max_hp": 120, 
+        "level": 27, 
+        "sprite_path": "menu_sprites/menusprite10.png",
+        "element": "Light"
+      },
+      { "name": "Lightake", 
+        "hp": 170, 
+        "max_hp": 200, 
+        "level": 35, 
+        "sprite_path": "menu_sprites/menusprite11.png",
+        "element": "Light"
+      },
+      { "name": "Solphen", 
+        "hp": 140, 
+        "max_hp": 180, 
+        "level": 30, 
+        "sprite_path": "menu_sprites/menusprite12.png",
+        "element": "Water"
+      },
+      { "name": "Molphen", 
+        "hp": 150, 
+        "max_hp": 190, 
+        "level": 35, 
+        "sprite_path": "menu_sprites/menusprite13.png",
+        "element": "Water"
+      },
+      { "name": "Golphen", 
+        "hp": 180, 
+        "max_hp": 240, 
+        "level": 43, 
+        "sprite_path": "menu_sprites/menusprite14.png",
+        "element": "Water"
+      },
+      { "name": "Grassit", 
+        "hp": 100, "max_hp": 130, 
+        "level": 20, 
+        "sprite_path": "menu_sprites/menusprite15.png",
+        "element": "Grass"
+      },
+      { "name": "Grassbug", 
+        "hp": 160, 
+        "max_hp": 160, 
+        "level": 37, 
+        "sprite_path": "menu_sprites/menusprite16.png",
+        "element": "Grass"
+      }
+    ],
+    "items": [
+      {
+        "name": "Heal Potion",
+        "count": 96,
+        "sprite_path": "ingame_ui/potion.png"
+      },
+      {
+        "name": "Strength Potion",
+        "count": 6,
+        "sprite_path": "ingame_ui/potion.png"
+      },
+      {
+        "name": "Defense Potion",
+        "count": 6,
+        "sprite_path": "ingame_ui/potion.png"
+      },
+      {
+        "name": "Coins",
+        "count": 103,
+        "sprite_path": "ingame_ui/coin.png"
+      },
+      {
+        "name": "Pokeball",
+        "count": 15,
+        "sprite_path": "ingame_ui/ball.png"
+      }
+    ]
+  },
+  "settings": {
+    "audio_volume": 0.5731958762886598,
+    "audio_muted": false
+  }
+}
