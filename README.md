@@ -4,8 +4,6 @@ A top-down monster-catching RPG built with **pygame**, inspired by classic
 Pokémon games. You explore tile maps, catch wild monsters, battle trainers in
 turn-based fights, trade at shops, and chat with other players online.
 
-![Gameplay](docs/gameplay.gif) <!-- TODO: add a short gameplay GIF -->
-
 > **Origin.** This was my final project for *Introduction to Programming (I)*
 > (NTHU CS, Fall 2025), built on the course's
 > [starter skeleton](https://github.com/Skivap/NTHU-I2P-I-Final-Project-2025).
